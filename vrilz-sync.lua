@@ -10,6 +10,7 @@ local routes = {
     [118517641508250] = { "Mount Soreya", BASE .. "features_soreya.lua",     BASE .. "ui_soreya.lua" },
     [76427490154192]  = { "Mount Lonely", BASE .. "features_lonely.lua",     BASE .. "ui_lonely.lua" },
     [96058414266541]  = { "Mount Senady", BASE .. "features_senady.lua",     BASE .. "ui_senady.lua" },
+    [79724399792884]  = { "Mount Forgotten", BASE .. "features_forgotten.lua", BASE .. "ui_forgotten.lua" },
 }
 
 local route = routes[game.PlaceId] or routes[game.GameId]
